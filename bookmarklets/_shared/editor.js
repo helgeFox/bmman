@@ -37,3 +37,7 @@ export function getCurrentEnvironment(url) {
   if (urls.prod.some(test)) environment = 'prod'
   return environment
 }
+
+export function isVueditor(url) {
+  return url.indexOf('//static-publish.') >= 0
+}
